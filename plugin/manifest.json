@@ -1,0 +1,40 @@
+{
+  "id": "com.local.icoexporter",
+  "name": "ICO Exporter",
+  "version": "1.0.2",
+  "main": "index.html",
+  "manifestVersion": 5,
+  "host": {
+    "app": "PS",
+    "minVersion": "25.0.0"
+  },
+  "requiredPermissions": {
+    "localFileSystem": "request"
+  },
+  "entrypoints": [
+    {
+      "type": "command",
+      "id": "exportIco",
+      "label": {
+        "default": "Export as ICO"
+      }
+    }
+  ],
+  "icons": [
+    {
+      "theme": [
+        "all"
+      ],
+      "width": 48,
+      "path": "plugin-icon.png",
+      "height": 48,
+      "scale": [
+        1,
+        2
+      ],
+      "species": [
+        "pluginList"
+      ]
+    }
+  ]
+}
